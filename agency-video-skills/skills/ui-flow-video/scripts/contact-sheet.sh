@@ -21,7 +21,14 @@ dur=$(ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 "$in"
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 
-stamp="drawtext=text='%{pts\\:hms}':x=12:y=12:fontsize=28:fontcolor=white:box=1:boxcolor=black@0.55:boxborderw=8"
+# Timestamp labels need ffmpeg's drawtext filter (built with freetype). Some builds, such as
+# Homebrew's standard ffmpeg, leave it out: then the sheet is made without labels.
+if ffmpeg -hide_banner -filters 2>/dev/null | grep -q ' drawtext '; then
+  label() { echo ",drawtext=text='$1':x=12:y=12:fontsize=$2:fontcolor=white:box=1:boxcolor=black@0.55:boxborderw=8"; }
+else
+  label() { :; }
+  echo "note: this ffmpeg has no drawtext filter, so tiles are not labelled with timestamps" >&2
+fi
 
 if [ "$mode" = "--at" ]; then
   times="${3:?--at needs a comma-separated list of seconds}"
@@ -29,14 +36,14 @@ if [ "$mode" = "--at" ]; then
   i=0
   IFS=',' read -ra TS <<<"$times"
   for t in "${TS[@]}"; do
-    ffmpeg -v error -y -ss "$t" -i "$in" -frames:v 1 -vf "scale=960:-2,drawtext=text='${t}s':x=12:y=12:fontsize=28:fontcolor=white:box=1:boxcolor=black@0.55:boxborderw=8" "$tmp/$(printf %04d $i).png" </dev/null || true
+    ffmpeg -v error -y -ss "$t" -i "$in" -frames:v 1 -vf "scale=960:-2$(label "${t}s" 28)" "$tmp/$(printf %04d $i).png" </dev/null || true
     ffmpeg -v error -y -ss "$t" -i "$in" -frames:v 1 "${base}.at-${t}.png" </dev/null || true
     i=$((i + 1))
   done
   n=$i
 else
   every="$mode"
-  ffmpeg -v error -y -i "$in" -vf "fps=1/${every},scale=480:-2,${stamp/fontsize=28/fontsize=20}" "$tmp/%04d.png" </dev/null
+  ffmpeg -v error -y -i "$in" -vf "fps=1/${every},scale=480:-2$(label '%{pts\:hms}' 20)" "$tmp/%04d.png" </dev/null
   n=$(ls "$tmp" | wc -l)
 fi
 
