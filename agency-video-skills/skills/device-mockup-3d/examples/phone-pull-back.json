@@ -1,0 +1,14 @@
+{
+  "device": "phone",
+  "color": "#1b1c1f",
+  "screen": {"video": "screen-only.mp4", "start": 0, "loop": false},
+  "shot": "pull-back",
+  "orbit": -22,
+  "duration": 4,
+  "fps": 30,
+  "resolution": [1920, 1080],
+  "accent": "#4fbf85",
+  "background": {"color": "#0f1512"},
+  "samples": 48,
+  "output": "out/phone"
+}

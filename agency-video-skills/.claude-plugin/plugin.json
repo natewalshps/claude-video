@@ -1,0 +1,12 @@
+{
+  "name": "agency-video-skills",
+  "description": "Agency video skills: case-study videos that replace decks, UI-to-video product flows in device mockups, and 3D device hero shots. Rendered locally with Remotion and Blender.",
+  "version": "0.1.0",
+  "author": {
+    "name": "natewalshps"
+  },
+  "repository": "https://github.com/natewalshps/claude-video",
+  "license": "MIT",
+  "keywords": ["video", "remotion", "blender", "case study", "ui", "figma", "device mockup", "product demo"],
+  "skills": "./skills/"
+}

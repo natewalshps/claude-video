@@ -1,0 +1,11 @@
+{
+  "device": "phone",
+  "screen": {"video": "screen-only.mp4", "loop": true},
+  "shot": "float",
+  "duration": 6,
+  "fps": 30,
+  "resolution": [1080, 1080],
+  "background": {"transparent": true},
+  "samples": 32,
+  "output": "out/phone-float"
+}

@@ -1,0 +1,277 @@
+{
+  "meta": {
+    "title": "Northwind × Harvest – case study",
+    "client": "Northwind Grocers (fictional example)",
+    "fps": 30,
+    "format": "16:9",
+    "pace": 1,
+    "transition": "fade",
+    "transitionDuration": 0.5,
+    "subtitles": false,
+    "confidential": "Example content · fictional client"
+  },
+  "brand": {
+    "background": "#0f1512",
+    "background2": "#1d3327",
+    "surface": "#17221c",
+    "text": "#f4f1ea",
+    "mutedText": "#aab5ae",
+    "accent": "#4fbf85",
+    "logo": "brand/agency.svg",
+    "clientLogo": "brand/client.svg",
+    "finish": true
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "eyebrow": "Case study · 2026",
+      "title": "Bringing the farmers' market online",
+      "subtitle": "How we designed and shipped Harvest for Northwind Grocers",
+      "voiceover": {
+        "text": "This is how we helped Northwind Grocers bring the farmers' market online."
+      }
+    },
+    {
+      "type": "chapter",
+      "number": 1,
+      "title": "The challenge",
+      "kicker": "Loyal customers, but a checkout built in 2011"
+    },
+    {
+      "type": "statement",
+      "eyebrow": "What we heard",
+      "text": "Customers loved the produce but abandoned 68% of online baskets before checkout.",
+      "highlight": [
+        "68%"
+      ],
+      "voiceover": {
+        "text": "Customers loved the produce, but two in three online baskets never made it to checkout."
+      }
+    },
+    {
+      "type": "beforeAfter",
+      "title": "From a back-office tool to a modern ops dashboard",
+      "before": "media/legacy-dashboard.png",
+      "after": "media/new-dashboard.png",
+      "beforeLabel": "2024",
+      "afterLabel": "Today"
+    },
+    {
+      "type": "chapter",
+      "number": 2,
+      "title": "Our approach"
+    },
+    {
+      "type": "process",
+      "eyebrow": "12 weeks, four phases",
+      "title": "How we worked",
+      "steps": [
+        {
+          "label": "Discover",
+          "detail": "40 shopper interviews, 3 farm visits"
+        },
+        {
+          "label": "Define",
+          "detail": "Jobs-to-be-done and a service blueprint"
+        },
+        {
+          "label": "Design",
+          "detail": "Prototype tested every Friday"
+        },
+        {
+          "label": "Deliver",
+          "detail": "iOS, Android and web in one release"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "Principles",
+      "title": "What guided the design",
+      "items": [
+        "Show the farm, not the warehouse",
+        "One thumb, one minute to checkout",
+        "Delivery windows people can plan around"
+      ]
+    },
+    {
+      "type": "product",
+      "eyebrow": "The product",
+      "title": "A shop that feels like the market",
+      "body": "Fresh picks lead the feed; filters live in a bottom sheet so the list never disappears.",
+      "device": {
+        "type": "iphone"
+      },
+      "deviceSide": "right",
+      "screenOptions": {
+        "home": {
+          "fixedTop": 168,
+          "fixedBottom": 83
+        }
+      },
+      "steps": [
+        {
+          "do": "show",
+          "screen": "home",
+          "hold": 0.8
+        },
+        {
+          "do": "scroll",
+          "to": 200
+        },
+        {
+          "do": "tap",
+          "x": 355,
+          "contentY": 415
+        },
+        {
+          "do": "open",
+          "kind": "sheet",
+          "screen": "filter-sheet",
+          "hold": 1.2
+        },
+        {
+          "do": "dismiss"
+        },
+        {
+          "do": "tap",
+          "x": 200,
+          "contentY": 487
+        },
+        {
+          "do": "push",
+          "screen": "product",
+          "hold": 1.4
+        }
+      ]
+    },
+    {
+      "type": "product",
+      "title": "And a dashboard for the ops team",
+      "body": "Orders, farms and delivery performance in one place.",
+      "device": {
+        "type": "macbook"
+      },
+      "deviceSide": "left",
+      "screens": [
+        "dashboard"
+      ],
+      "mode": "scroll"
+    },
+    {
+      "type": "chapter",
+      "number": 3,
+      "title": "The results"
+    },
+    {
+      "type": "stats",
+      "eyebrow": "First 6 months",
+      "title": "Impact",
+      "items": [
+        {
+          "value": 41,
+          "suffix": "%",
+          "label": "more completed checkouts"
+        },
+        {
+          "value": 4.8,
+          "decimals": 1,
+          "suffix": "★",
+          "label": "App Store rating"
+        },
+        {
+          "value": 12480,
+          "label": "weekly orders"
+        },
+        {
+          "value": 2.1,
+          "decimals": 1,
+          "prefix": "$",
+          "suffix": "M",
+          "label": "new monthly revenue"
+        }
+      ],
+      "footnote": "Example figures for a fictional client."
+    },
+    {
+      "type": "chart",
+      "eyebrow": "Weekly orders",
+      "title": "Growth after launch",
+      "data": [
+        {
+          "label": "Jan",
+          "value": 4200
+        },
+        {
+          "label": "Feb",
+          "value": 5100
+        },
+        {
+          "label": "Mar",
+          "value": 6900
+        },
+        {
+          "label": "Apr",
+          "value": 8400
+        },
+        {
+          "label": "May",
+          "value": 10100
+        },
+        {
+          "label": "Jun",
+          "value": 12480
+        }
+      ],
+      "highlight": "Jun",
+      "footnote": "Example data for a fictional client."
+    },
+    {
+      "type": "quote",
+      "text": "Harvest made our farmers feel present in every order. Our customers noticed within weeks.",
+      "author": "Jordan Ellis",
+      "role": "VP Digital, Northwind Grocers (fictional)"
+    },
+    {
+      "type": "logos",
+      "title": "Farms now selling through Harvest",
+      "logos": [
+        "logos/partner-1.svg",
+        "logos/partner-2.svg",
+        "logos/partner-3.svg",
+        "logos/partner-4.svg",
+        "logos/partner-5.svg",
+        "logos/partner-6.svg"
+      ]
+    },
+    {
+      "type": "team",
+      "title": "The team",
+      "people": [
+        {
+          "name": "Strategy lead",
+          "role": "Research & service design"
+        },
+        {
+          "name": "Design lead",
+          "role": "Product & visual design"
+        },
+        {
+          "name": "Tech lead",
+          "role": "iOS, Android, web"
+        },
+        {
+          "name": "Delivery lead",
+          "role": "Client partnership"
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "title": "What could we grow together?",
+      "subtitle": "Next: phase two – subscriptions and farm stories",
+      "cta": "Let's talk",
+      "contact": "hello@youragency.example"
+    }
+  ]
+}

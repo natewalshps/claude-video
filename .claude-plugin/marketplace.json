@@ -1,0 +1,15 @@
+{
+  "name": "claude-video",
+  "description": "Video skills for Claude, including the agency-video-skills plugin",
+  "owner": {
+    "name": "natewalshps"
+  },
+  "plugins": [
+    {
+      "name": "agency-video-skills",
+      "description": "Case-study videos, UI-to-video flows in device mockups, and 3D device shots (Remotion + Blender, local rendering)",
+      "version": "0.1.0",
+      "source": "./agency-video-skills"
+    }
+  ]
+}

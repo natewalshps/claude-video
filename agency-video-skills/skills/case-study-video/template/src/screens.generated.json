@@ -1,0 +1,22 @@
+{
+  "dashboard": {
+    "src": "screens/dashboard.png",
+    "width": 1440,
+    "height": 1700
+  },
+  "filter-sheet": {
+    "src": "screens/filter-sheet.png",
+    "width": 786,
+    "height": 940
+  },
+  "home": {
+    "src": "screens/home.png",
+    "width": 786,
+    "height": 3600
+  },
+  "product": {
+    "src": "screens/product.png",
+    "width": 786,
+    "height": 1704
+  }
+}

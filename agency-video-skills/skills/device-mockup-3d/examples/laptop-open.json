@@ -1,0 +1,14 @@
+{
+  "device": "laptop",
+  "color": "#c9cbcf",
+  "screen": {"image": "dashboard.png"},
+  "shot": "laptop-open",
+  "lidAngle": 105,
+  "duration": 4,
+  "fps": 30,
+  "resolution": [1920, 1080],
+  "accent": "#4fbf85",
+  "background": {"color": "#0f1512"},
+  "samples": 48,
+  "output": "out/laptop"
+}
