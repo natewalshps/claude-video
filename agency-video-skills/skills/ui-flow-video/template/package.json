@@ -1,0 +1,30 @@
+{
+  "name": "ui-flow-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turns UI stills / Figma exports into device-mockup walkthrough videos (Remotion).",
+  "scripts": {
+    "studio": "remotion studio",
+    "screens": "python3 scripts/prepare-screens.py",
+    "check": "node scripts/check-flow.mjs",
+    "stills": "node scripts/stills.mjs --scale 0.5 --every 2",
+    "render": "remotion render UIFlow out/ui-flow.mp4",
+    "render:draft": "remotion render UIFlow out/draft.mp4 --scale=0.5",
+    "render:screen-only": "remotion render ScreenOnly out/screen-only.mp4",
+    "sheet": "bash scripts/contact-sheet.sh out/ui-flow.mp4 2 5",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/transitions": "4.0.549",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.549",
+    "@remotion/bundler": "4.0.549",
+    "@remotion/renderer": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}

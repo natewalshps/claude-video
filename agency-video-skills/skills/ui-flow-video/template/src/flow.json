@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "title": "Harvest app walkthrough",
+    "fps": 30,
+    "format": "16:9",
+    "pace": 1,
+    "sceneTransition": 0.6
+  },
+  "theme": {
+    "background": "#0f1512",
+    "background2": "#1d3327",
+    "text": "#f4f1ea",
+    "mutedText": "#b9c2bc",
+    "accent": "#4fbf85",
+    "finish": true
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "eyebrow": "Prototype walkthrough",
+      "title": "Harvest",
+      "subtitle": "Ordering local groceries in under a minute",
+      "duration": 3
+    },
+    {
+      "id": "mobile",
+      "device": {
+        "type": "iphone",
+        "color": "black",
+        "pointer": "touch"
+      },
+      "captions": "side",
+      "deviceSide": "left",
+      "screenOptions": {
+        "home": {
+          "fixedTop": 168,
+          "fixedBottom": 83
+        }
+      },
+      "steps": [
+        {
+          "do": "show",
+          "screen": "home",
+          "caption": {
+            "title": "Browse what's fresh",
+            "body": "The home feed leads with this week's local harvest."
+          }
+        },
+        {
+          "do": "scroll",
+          "to": 200
+        },
+        {
+          "do": "tap",
+          "x": 355,
+          "contentY": 415,
+          "note": "Filter link"
+        },
+        {
+          "do": "open",
+          "kind": "sheet",
+          "screen": "filter-sheet",
+          "caption": {
+            "title": "Filter in one tap",
+            "body": "A bottom sheet keeps the list in view."
+          }
+        },
+        {
+          "do": "tap",
+          "x": 196,
+          "y": 747,
+          "note": "Show 24 results"
+        },
+        {
+          "do": "dismiss"
+        },
+        {
+          "do": "tap",
+          "x": 200,
+          "contentY": 487,
+          "note": "Heirloom tomatoes card"
+        },
+        {
+          "do": "push",
+          "screen": "product",
+          "transition": "slide",
+          "caption": {
+            "title": "Everything on one screen",
+            "body": "Origin, price and add-to-cart without scrolling."
+          }
+        },
+        {
+          "do": "zoom",
+          "scale": 1.6,
+          "x": 196,
+          "y": 520
+        },
+        {
+          "do": "highlight",
+          "x": 18,
+          "y": 508,
+          "w": 357,
+          "h": 80,
+          "radius": 12,
+          "label": "Farm story"
+        },
+        {
+          "do": "zoom",
+          "scale": 1
+        },
+        {
+          "do": "tap",
+          "x": 266,
+          "y": 790,
+          "note": "Add to cart"
+        },
+        {
+          "do": "open",
+          "kind": "modal",
+          "screen": "added-modal",
+          "caption": {
+            "title": "Clear confirmation",
+            "body": "Delivery window and free-shipping nudge in one place."
+          }
+        },
+        {
+          "do": "dismiss"
+        },
+        {
+          "do": "back"
+        },
+        {
+          "do": "tap",
+          "x": 353,
+          "y": 80,
+          "note": "Menu button"
+        },
+        {
+          "do": "open",
+          "kind": "drawer",
+          "screen": "menu-drawer",
+          "from": "left",
+          "caption": {
+            "title": "Account, one swipe away",
+            "body": "A drawer for orders, addresses and settings."
+          }
+        },
+        {
+          "do": "dismiss"
+        },
+        {
+          "do": "tap",
+          "x": 145,
+          "y": 134,
+          "note": "Search field",
+          "caption": {
+            "title": "Search as you type",
+            "body": "Results narrow with every letter."
+          }
+        },
+        {
+          "do": "type",
+          "text": "blueberries",
+          "x": 48,
+          "y": 134,
+          "fontSize": 16,
+          "color": "#17201b",
+          "mask": {
+            "w": 300,
+            "h": 24,
+            "color": "#ffffff"
+          }
+        },
+        {
+          "do": "open",
+          "kind": "toast",
+          "screen": "saved-toast",
+          "autoDismiss": 1.4,
+          "hold": 1.8
+        }
+      ]
+    },
+    {
+      "id": "desktop",
+      "device": {
+        "type": "macbook",
+        "pointer": "cursor"
+      },
+      "captions": "bottom",
+      "steps": [
+        {
+          "do": "show",
+          "screen": "dashboard",
+          "caption": {
+            "title": "Plus an ops dashboard for the team"
+          }
+        },
+        {
+          "do": "tap",
+          "x": 1359,
+          "y": 52,
+          "note": "Export"
+        },
+        {
+          "do": "scroll",
+          "to": 560
+        },
+        {
+          "do": "zoom",
+          "scale": 1.7,
+          "x": 840,
+          "contentY": 800
+        },
+        {
+          "do": "wait",
+          "duration": 1
+        },
+        {
+          "do": "zoom",
+          "scale": 1
+        }
+      ]
+    }
+  ]
+}

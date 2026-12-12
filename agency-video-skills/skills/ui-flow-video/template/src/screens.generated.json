@@ -1,0 +1,37 @@
+{
+  "added-modal": {
+    "src": "screens/added-modal.png",
+    "width": 640,
+    "height": 512
+  },
+  "dashboard": {
+    "src": "screens/dashboard.png",
+    "width": 1440,
+    "height": 1700
+  },
+  "filter-sheet": {
+    "src": "screens/filter-sheet.png",
+    "width": 786,
+    "height": 940
+  },
+  "home": {
+    "src": "screens/home.png",
+    "width": 786,
+    "height": 3600
+  },
+  "menu-drawer": {
+    "src": "screens/menu-drawer.png",
+    "width": 600,
+    "height": 1704
+  },
+  "product": {
+    "src": "screens/product.png",
+    "width": 786,
+    "height": 1704
+  },
+  "saved-toast": {
+    "src": "screens/saved-toast.png",
+    "width": 720,
+    "height": 102
+  }
+}
